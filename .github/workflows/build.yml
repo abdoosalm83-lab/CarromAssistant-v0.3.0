@@ -11,8 +11,8 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 8.7
-      - run: unzip -q CarromAssistant-v0.3.0.zip -d project
+          gradle-version: 8.9
+      - run: unzip -q CarromAssistant-v0.3.1 -d project
       - name: Build
         run: |
           file=$(find project -name 'settings.gradle*' | head -n 1)
